@@ -1,0 +1,38 @@
+/* reset.css - 基礎重置與變數配色 */
+:root {
+  --bg-color: #faf8f5;
+  --surface-color: #ffffff;
+  --primary-color: #2c3e50;    /* 沉穩藍灰 */
+  --accent-color: #d97757;     /* 暖橘紅（膠捲/底片感點綴） */
+  --text-color: #333333;
+  --muted-color: #666666;
+  --border-color: #e0dcd3;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.75;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
