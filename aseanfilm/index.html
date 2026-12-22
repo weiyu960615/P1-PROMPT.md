@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>城中異客｜大二影展專題介紹（臺中東協廣場）</title>
+  <meta name="description" content="行銷系大二影展專題「城中異客」介紹網站，記錄臺中東協廣場的異國文化、美食與城市日常，整合 YouTube 短片、Google 地圖與資料來源。">
+  <meta name="keywords" content="城中異客, 大二影展, 東協廣場, 臺中紀實短片, 逢甲大學, 行銷系專題">
+  <meta property="og:title" content="城中異客｜大二影展專題介紹">
+  <meta property="og:description" content="用 3 分鐘鏡頭走進臺中東協廣場，看見台灣另一種豐富的城市風景。">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="site-title">🎬 城中異客｜大二影展專題</div>
+      <nav class="main-nav" aria-label="頁內主導覽列">
+        <a href="#intro">專題簡介</a>
+        <a href="#video">影展短片</a>
+        <a href="#highlights">三大亮點</a>
+        <a href="#spots">拍攝動線</a>
+        <a href="#map">Google 地圖</a>
+        <a href="#css-notes">製作架構</a>
+        <a href="#sources">資料來源</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <main>
+      <section class="hero" id="intro">
+        <h1>城中異客：走進臺中東協廣場的城市日常</h1>
+        <p class="subtitle">大二「您自己的影展專題介紹」｜延續 <code>index05.html</code> 語意結構，結合實地走訪與 3 分鐘紀實短片。</p>
+      </section>
+
+      <section class="card" id="video">
+        <h2>影展正片觀看</h2>
+        <p>這支短片記錄了我們從臺中火車站步行至東協廣場的過程，透過鏡頭捕捉街道招牌、異國美食與週末人潮，呈現多元文化在臺中的生活剪影。</p>
+        <div class="embed-responsive">
+          <iframe
+            src="https://www.youtube.com/embed/p6QAc2earo8"
+            title="城中異客影展專題介紹影片"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <p>若播放器無法載入，可前往 <a href="https://youtu.be/p6QAc2earo8?si=sw8b0yNO2yz4oinq" target="_blank" rel="noopener">YouTube 觀看原始影片</a>。</p>
+      </section>
+
+      <section class="card" id="highlights">
+        <h2>專題三大亮點</h2>
+        <ul>
+          <li><strong>視覺層次：</strong>街頭霓虹招牌、異國文字與建築光影交錯，營造強烈的空間辨識度。</li>
+          <li><strong>飲食文化：</strong>記錄廣場周邊道地的越南、印尼、泰國與菲律賓特色料理與小吃。</li>
+          <li><strong>城市記憶：</strong>從第一廣場轉型為多元文化聚集地，展現臺中的包容與活力。</li>
+        </ul>
+
+        <figure class="photo-box">
+          <img src="images/poster.jpg" alt="臺中東協廣場街景與影展專題封面">
+          <figcaption>圖一：臺中東協廣場實地取景畫面（請確認檔案位於 images/poster.jpg）</figcaption>
+        </figure>
+      </section>
+
+      <section class="card" id="spots">
+        <h2>走讀順序與拍攝動線</h2>
+        <ol>
+          <li>先觀看上方 YouTube 影展短片，掌握整體敘事節奏與場域氛圍。</li>
+          <li>從綠川西街入口切入取景，再走進異國招牌街區捕捉細節。</li>
+          <li>對照下方基本資訊表與 Google 地圖，安排週末散步或二次補拍。</li>
+        </ol>
+
+        <div class="grid-2">
+          <div class="mini-box">
+            <h3>1. 綠川西街入口</h3>
+            <p>水岸倒影與廣場建築形成對比，適合拍攝開場遠景與過場畫面。</p>
+          </div>
+          <div class="mini-box">
+            <h3>2. 異國招牌街區</h3>
+            <p>多語系招牌與市集節奏濃厚，是本片最具辨識度的視覺段落。</p>
+          </div>
+        </div>
+
+        <figure class="photo-box" style="margin-top: 1.2rem;">
+          <img src="images/scene1.jpg" alt="東協廣場周邊拍攝花絮照片">
+          <figcaption>圖二：實地走訪與取景花絮（請確認檔案位於 images/scene1.jpg）</figcaption>
+        </figure>
+      </section>
+
+      <section class="card" id="info-table">
+        <h2>場域基本資訊比較表</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>項目</th>
+                <th>內容說明</th>
+                <th>探訪／拍攝建議</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>地點名稱</td>
+                <td>東協廣場（原第一廣場）</td>
+                <td>距離臺中火車站步行約 5 分鐘</td>
+              </tr>
+              <tr>
+                <td>地址</td>
+                <td>臺中市中區綠川西街 135 號</td>
+                <td>可搭配綠川水岸步道一同順遊</td>
+              </tr>
+              <tr>
+                <td>熱門時段</td>
+                <td>週六、週日下午至傍晚</td>
+                <td>人潮最豐富，適合拍攝紀實氛圍</td>
+              </tr>
+              <tr>
+                <td>作品片長</td>
+                <td>約 3 分鐘</td>
+                <td>建議開啟聲音體驗環境音與剪輯節奏</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="map">
+        <h2>拍攝地點 Google 地圖</h2>
+        <p>東協廣場位於臺中市中區核心地帶，緊鄰綠川與臺中火車站，交通十分便利。</p>
+        <div class="embed-responsive">
+          <iframe
+            src="https://maps.google.com/maps?q=臺中東協廣場&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            title="臺中東協廣場 Google 地圖"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </section>
+
+      <section class="card" id="css-notes">
+        <h2>CSS 模組化與製作架構</h2>
+        <ul>
+          <li><code>css/reset.css</code>：重置預設間距、定義色彩變數與基礎字體。</li>
+          <li><code>css/layout.css</code>：管理頂部導覽列、Grid 雙欄版面、側邊欄與頁尾。</li>
+          <li><code>css/style.css</code>：整理卡片框線、閱讀層次、有框表格、媒體比例與 RWD 斷點。</li>
+        </ul>
+      </section>
+
+      <section class="card" id="sources">
+        <h2>資料來源</h2>
+        <ul>
+          <li>影展影片來源：<a href="https://youtu.be/p6QAc2earo8?si=sw8b0yNO2yz4oinq" target="_blank" rel="noopener">YouTube - 城中異客影展專題作品</a></li>
+          <li>前次作業參考：<a href="https://weiyu0615.free.je/index05.html" target="_blank" rel="noopener">index05.html 語意結構頁</a></li>
+          <li>地理資訊與街景：Google Maps（臺中市中區東協廣場）</li>
+        </ul>
+      </section>
+    </main>
+
+    <aside class="sidebar" aria-label="頁內導覽側邊欄">
+      <h2>頁內導覽</h2>
+      <ul>
+        <li><a href="#intro">專題簡介</a></li>
+        <li><a href="#video">影展短片</a></li>
+        <li><a href="#highlights">三大亮點</a></li>
+        <li><a href="#spots">走讀與拍攝動線</a></li>
+        <li><a href="#info-table">基本資訊表格</a></li>
+        <li><a href="#map">Google 地圖</a></li>
+        <li><a href="#css-notes">CSS 模組化說明</a></li>
+        <li><a href="#sources">資料來源</a></li>
+      </ul>
+      <div class="mini-box" style="margin-top: 1.2rem;">
+        <strong>專題資訊</strong>
+        <p style="font-size: 0.9rem; margin: 0.4rem 0 0;">作者：陳薇予<br>主題：城中異客（大二影展）<br>架構：單頁錨點 + Grid + RWD</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 陳薇予｜城中異客影展專題｜<a href="#intro">回到頂部</a></p>
+  </footer>
+
+</body>
+</html>
